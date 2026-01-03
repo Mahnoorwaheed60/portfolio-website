@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahnoor.dev | Frontend Developer</title>
+    <!-- <link rel="stylesheet" href="styles.css"> -->
+    <link rel="stylesheet" href="styless.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+   
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div id="loading-screen">
+        <div class="console-container">
+            <div class="console-header">
+                <div class="console-title">terminal.exe — Mahnoor.dev</div>
+                <div class="console-actions">
+                    <div class="console-btn"></div>
+                    <div class="console-btn"></div>
+                    <div class="console-btn"></div>
+                </div>
+            </div>
+            <div class="console-body">
+                <div class="console-line">Initializing Mahnoor.dev...</div>
+                <div class="console-line">Loading creativity.js...</div>
+                <div class="console-line">Loading animations.css...</div>
+                <div class="console-line">Compiling magic...</div>
+                <div class="console-line success">Portfolio Loaded Successfully <span class="blinking-cursor"></span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <a href="#" class="logo">&#60;Mahnoor Waheed/&#62;</a>
+        
+        <nav class="desktop-nav">
+            <a href="#" class="nav-link">Home</a>
+            <a href="#" class="nav-link">About</a>
+            <a href="#" class="nav-link">Skills</a>
+            <a href="#" class="nav-link">Projects</a>
+            <a href="#" class="nav-link">Contact</a>
+        </nav>
+        
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fas fa-bars"></i>
+        </button>
+        
+        <nav class="mobile-nav" id="mobileNav">
+            <button class="close-menu" id="closeMenuBtn">
+                <i class="fas fa-times"></i>
+            </button>
+            <a href="#" class="nav-link">Home</a>
+            <a href="#" class="nav-link">About</a>
+            <a href="#" class="nav-link">Skills</a>
+            <a href="#" class="nav-link">Projects</a>
+            <a href="#" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <!-- Background Grid -->
+        <div class="grid-bg"></div>
+        
+        <!-- Content -->
+        <div class="hero-content">
+            <p class="intro-line">Hi, I'm Mahnoor</p>
+            <h1 class="main-heading">Frontend Developer & Creative Coder</h1>
+            <p class="subline">I build interactive, animated and modern web experiences.</p>
+            
+            <div class="contact-info">
+                <p>Email: <a href="mailto:hello@mahnoor.dev">hello@mahnoor.dev</a></p>
+                <p>Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></p>
+            </div>
+            
+            <div class="btn-container">
+                <button class="hero-btn">View CV</button>
+                <button class="hero-btn">See Reviews</button>
+                <a href="mailto:hello@mahnoor.dev" class="hero-btn">Email Me</a>
+                <a href="tel:+1234567890" class="hero-btn">Call Me</a>
+            </div>
+        </div>
+        
+        <!-- Animation Container -->
+        <div class="animation-container">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+            <canvas id="particle-field"></canvas>
+        </div>
+        
+       
+    </section>
+
+
+        <!-- About Me Section -->
+        <section class="about-section" id="about">
+            <h2 class="section-title">About Me</h2>
+            
+            <div class="about-content">
+                <!-- Introduction Subsection -->
+                <div class="subsection" id="introduction">
+                    <div class="subsection-header">
+                        <div class="subsection-icon">
+                            <span>&lt;/&gt;</span>
+                        </div>
+                        <h3 class="subsection-title">Introduction</h3>
+                    </div>
+                    
+                    <div class="subsection-content">
+                        <div class="dashed-line-container">
+                            <div class="dashed-line"></div>
+                        </div>
+                        
+                        <div class="subsection-text">
+                            <p class="paragraph">
+                                I started my web development journey in <span class="highlight">mid-2024</span>. I'm a <span class="highlight">frontend developer</span> who loves creating <span class="highlight">animated</span>, <span class="highlight">interactive</span>, and modern user interfaces.
+                            </p>
+                            <p class="paragraph">
+                                Even though I'm still growing in <span class="highlight">JavaScript frameworks</span>, my passion pushes me to learn every day. I'm dedicated to building <span class="highlight">high-quality visuals</span>, <span class="highlight">smooth interactions</span>, and <span class="highlight">creative UI experiences</span>.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Skills Subsection -->
+                <div class="subsection" id="skills">
+                    <div class="subsection-header">
+                        <div class="subsection-icon">
+                            <span>&lt;/&gt;</span>
+                        </div>
+                        <h3 class="subsection-title">Skills</h3>
+                    </div>
+                    
+                    <div class="subsection-content">
+                        <div class="dashed-line-container">
+                            <div class="dashed-line"></div>
+                        </div>
+                        
+                        <div class="subsection-text">
+                            <p class="paragraph">
+                                I specialize in building <span class="highlight">modern</span> and <span class="highlight">visually appealing</span> front-end interfaces. I'm highly comfortable with <span class="highlight">HTML</span>, <span class="highlight">CSS</span>, <span class="highlight">JavaScript</span>, <span class="highlight">Tailwind CSS</span>, and <span class="highlight">creative UI animations</span>.
+                            </p>
+                            <p class="paragraph">
+                                I'm focused on writing <span class="highlight">clean code</span>, crafting <span class="highlight">responsive layouts</span>, and designing <span class="highlight">smooth user experiences</span>.
+                            </p>
+                            
+                            <div class="skills-container">
+                                <div class="skill-badges">
+                                    <div class="skill-badge">HTML</div>
+                                    <div class="skill-badge">CSS</div>
+                                    <div class="skill-badge">JavaScript</div>
+                                    <div class="skill-badge">Tailwind CSS</div>
+                                    <div class="skill-badge">GSAP / AOS Animation</div>
+                                    <div class="skill-badge">Responsive Design</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+         
+        </section>
+          <!-- Skills Section -->
+        <section class="skills-section" id="skills">
+            <h2 class="section-title" id="skillsTitle">My Skills</h2>
+            <p class="section-subtitle" id="skillsSubtitle">
+                Technologies I work with to bring designs to life.
+            </p>
+            
+            <div class="skills-grid">
+                <!-- HTML5 -->
+                <div class="flip-card" id="htmlCard">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="skill-icon">
+                                <i class="fab fa-html5"></i>
+                            </div>
+                            <h3 class="skill-name">HTML5</h3>
+                            <div class="hover-hint">Hover to flip</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <p class="skill-description">
+                                Semantic markup and modern HTML5 features for clean, accessible web structures.
+                            </p>
+                            <div class="proficiency-label">Proficiency</div>
+                            <div class="proficiency-bar">
+                                <div class="proficiency-fill" data-width="95"></div>
+                            </div>
+                            <div class="proficiency-value">95%</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- CSS3 -->
+                <div class="flip-card" id="cssCard">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="skill-icon">
+                                <i class="fab fa-css3-alt"></i>
+                            </div>
+                            <h3 class="skill-name">CSS3</h3>
+                            <div class="hover-hint">Hover to flip</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <p class="skill-description">
+                                Advanced styling with Flexbox, Grid, animations, and responsive design techniques.
+                            </p>
+                            <div class="proficiency-label">Proficiency</div>
+                            <div class="proficiency-bar">
+                                <div class="proficiency-fill" data-width="90"></div>
+                            </div>
+                            <div class="proficiency-value">90%</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- JavaScript -->
+                <div class="flip-card" id="jsCard">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="skill-icon">
+                                <i class="fab fa-js-square"></i>
+                            </div>
+                            <h3 class="skill-name">JavaScript</h3>
+                            <div class="hover-hint">Hover to flip</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <p class="skill-description">
+                                ES6+ features, DOM manipulation, async programming, and modern JS patterns.
+                            </p>
+                            <div class="proficiency-label">Proficiency</div>
+                            <div class="proficiency-bar">
+                                <div class="proficiency-fill" data-width="88"></div>
+                            </div>
+                            <div class="proficiency-value">88%</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- React -->
+                <div class="flip-card" id="reactCard">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="skill-icon">
+                                <i class="fab fa-react"></i>
+                            </div>
+                            <h3 class="skill-name">React.js</h3>
+                            <div class="hover-hint">Hover to flip</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <p class="skill-description">
+                                Building dynamic, component-based UIs with hooks, state management, and React Router.
+                            </p>
+                            <div class="proficiency-label">Proficiency</div>
+                            <div class="proficiency-bar">
+                                <div class="proficiency-fill" data-width="85"></div>
+                            </div>
+                            <div class="proficiency-value">85%</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tailwind CSS -->
+                <div class="flip-card" id="tailwindCard">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="skill-icon">
+                                <i class="fas fa-wind"></i>
+                            </div>
+                            <h3 class="skill-name">Tailwind CSS</h3>
+                            <div class="hover-hint">Hover to flip</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <p class="skill-description">
+                                Utility-first CSS framework for rapid UI development with responsive design.
+                            </p>
+                            <div class="proficiency-label">Proficiency</div>
+                            <div class="proficiency-bar">
+                                <div class="proficiency-fill" data-width="92"></div>
+                            </div>
+                            <div class="proficiency-value">92%</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- AOS Animation -->
+                <div class="flip-card" id="aosCard">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="skill-icon">
+                                <i class="fas fa-magic"></i>
+                            </div>
+                            <h3 class="skill-name">AOS Animations</h3>
+                            <div class="hover-hint">Hover to flip</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <p class="skill-description">
+                                Scroll-triggered animations for engaging user experiences and smooth transitions.
+                            </p>
+                            <div class="proficiency-label">Proficiency</div>
+                            <div class="proficiency-bar">
+                                <div class="proficiency-fill" data-width="87"></div>
+                            </div>
+                            <div class="proficiency-value">87%</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Git & GitHub -->
+                <div class="flip-card" id="gitCard">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="skill-icon">
+                                <i class="fab fa-git-alt"></i>
+                            </div>
+                            <h3 class="skill-name">Git & GitHub</h3>
+                            <div class="hover-hint">Hover to flip</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <p class="skill-description">
+                                Version control, collaborative workflows, and deployment using Git and GitHub.
+                            </p>
+                            <div class="proficiency-label">Proficiency</div>
+                            <div class="proficiency-bar">
+                                <div class="proficiency-fill" data-width="90"></div>
+                            </div>
+                            <div class="proficiency-value">90%</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Responsive Design -->
+                <div class="flip-card" id="responsiveCard">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="skill-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <h3 class="skill-name">Responsive Design</h3>
+                            <div class="hover-hint">Hover to flip</div>
+                        </div>
+                        <div class="flip-card-back">
+                            <p class="skill-description">
+                                Creating websites that work perfectly across all devices and screen sizes.
+                            </p>
+                            <div class="proficiency-label">Proficiency</div>
+                            <div class="proficiency-bar">
+                                <div class="proficiency-fill" data-width="94"></div>
+                            </div>
+                            <div class="proficiency-value">94%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            
+        </section>
+
+<!-- Project Section -->
+
+ <section class="projects-section" id="projects">
+            <h2 class="section-title" id="projectsTitle">My Projects</h2>
+            <!-- <div class="title-underline" id="titleUnderline"></div> -->
+
+            <div class="projects-grid">
+                <!-- Project 1: Car Dealz -->
+                <div class="project-card" id="project1">
+                    <div class="project-slider">
+                        <!-- Slider Images -->
+                        <div class="slider-images">
+                            <div class="slider-image active" data-index="0">
+                                <i class="fas fa-car"></i>
+                            </div>
+                            <div class="slider-image" data-index="1">
+                                <i class="fas fa-tachometer-alt"></i>
+                            </div>
+                            <div class="slider-image" data-index="2">
+                                <i class="fas fa-calendar-check"></i>
+                            </div>
+                        </div>
+
+                        <!-- Navigation Arrows -->
+                        <button class="slider-nav prev">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="slider-nav next">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+
+                        <!-- Slider Dots -->
+                        <div class="slider-dots">
+                            <div class="slider-dot active" data-slide="0"></div>
+                            <div class="slider-dot" data-slide="1"></div>
+                            <div class="slider-dot" data-slide="2"></div>
+                        </div>
+                    </div>
+
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div>
+                                <h3 class="project-title">Car Dealz</h3>
+                                <p class="project-subtitle">Car Dealer Platform</p>
+                            </div>
+                            <div class="project-likes" onclick="likeProject(this)">
+                                <i class="fas fa-heart"></i>
+                                <span>24</span>
+                            </div>
+                        </div>
+
+                        <p class="project-description">
+                            A multi-page car dealership website with interactive dashboard, booking system, and secure
+                            payment integration.
+                        </p>
+
+                        <div class="tech-tags">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">Responsive Design</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="#" class="project-link demo-btn">
+                                <i class="fas fa-external-link-alt"></i>
+                                Live Demo
+                            </a>
+                            <a href="#" class="project-link github-btn">
+                                <i class="fab fa-github"></i>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Portfolio Website -->
+                <div class="project-card" id="project2">
+                    <div class="project-slider">
+                        <!-- Slider Images -->
+                        <div class="slider-images">
+                            <div class="slider-image active" data-index="0">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <div class="slider-image" data-index="1">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <div class="slider-image" data-index="2">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                        </div>
+
+                        <!-- Navigation Arrows -->
+                        <button class="slider-nav prev">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="slider-nav next">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+
+                        <!-- Slider Dots -->
+                        <div class="slider-dots">
+                            <div class="slider-dot active" data-slide="0"></div>
+                            <div class="slider-dot" data-slide="1"></div>
+                            <div class="slider-dot" data-slide="2"></div>
+                        </div>
+                    </div>
+
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div>
+                                <h3 class="project-title">Portfolio Website</h3>
+                                <p class="project-subtitle">Personal Brand & Showcase</p>
+                            </div>
+                            <div class="project-likes" onclick="likeProject(this)">
+                                <i class="fas fa-heart"></i>
+                                <span>42</span>
+                            </div>
+                        </div>
+
+                        <p class="project-description">
+                            My personal animated portfolio with black and neon green theme, responsive design, and
+                            cursor tracking effects.
+                        </p>
+
+                        <div class="tech-tags">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">AOS Animations</span>
+                            <span class="tech-tag">Responsive Design</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="#" class="project-link demo-btn">
+                                <i class="fas fa-external-link-alt"></i>
+                                Live Demo
+                            </a>
+                            <a href="#" class="project-link github-btn">
+                                <i class="fab fa-github"></i>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Crypto Dashboard -->
+                <div class="project-card" id="project3">
+                    <div class="project-slider">
+                        <!-- Slider Images -->
+                        <div class="slider-images">
+                            <div class="slider-image active" data-index="0">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="slider-image" data-index="1">
+                                <i class="fas fa-coins"></i>
+                            </div>
+                            <div class="slider-image" data-index="2">
+                                <i class="fas fa-wallet"></i>
+                            </div>
+                        </div>
+
+                        <!-- Navigation Arrows -->
+                        <button class="slider-nav prev">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="slider-nav next">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+
+                        <!-- Slider Dots -->
+                        <div class="slider-dots">
+                            <div class="slider-dot active" data-slide="0"></div>
+                            <div class="slider-dot" data-slide="1"></div>
+                            <div class="slider-dot" data-slide="2"></div>
+                        </div>
+                    </div>
+
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div>
+                                <h3 class="project-title">Crypto Dashboard</h3>
+                                <p class="project-subtitle">Real-time Cryptocurrency Tracker</p>
+                            </div>
+                            <div class="project-likes" onclick="likeProject(this)">
+                                <i class="fas fa-heart"></i>
+                                <span>18</span>
+                            </div>
+                        </div>
+
+                        <p class="project-description">
+                            A real-time cryptocurrency dashboard with live price tracking, portfolio management, and
+                            interactive charts. 
+                        </p>
+
+                        <div class="tech-tags">
+                            <span class="tech-tag">React.js</span>
+                            <span class="tech-tag">Chart.js</span>
+                            <span class="tech-tag">API Integration</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                            <span class="tech-tag">Real-time Updates</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="#" class="project-link demo-btn">
+                                <i class="fas fa-external-link-alt"></i>
+                                Live Demo
+                            </a>
+                            <a href="#" class="project-link github-btn">
+                                <i class="fab fa-github"></i>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Fitness App -->
+                <div class="project-card" id="project4">
+                    <div class="project-slider">
+                        <!-- Slider Images -->
+                        <div class="slider-images">
+                            <div class="slider-image active" data-index="0">
+                                <i class="fas fa-dumbbell"></i>
+                            </div>
+                            <div class="slider-image" data-index="1">
+                                <i class="fas fa-chart-bar"></i>
+                            </div>
+                            <div class="slider-image" data-index="2">
+                                <i class="fas fa-user-check"></i>
+                            </div>
+                        </div>
+
+                        <!-- Navigation Arrows -->
+                        <button class="slider-nav prev">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="slider-nav next">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+
+                        <!-- Slider Dots -->
+                        <div class="slider-dots">
+                            <div class="slider-dot active" data-slide="0"></div>
+                            <div class="slider-dot" data-slide="1"></div>
+                            <div class="slider-dot" data-slide="2"></div>
+                        </div>
+                    </div>
+
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div>
+                                <h3 class="project-title">FitTrack Pro</h3>
+                                <p class="project-subtitle">Fitness Tracking Application</p>
+                            </div>
+                            <div class="project-likes" onclick="likeProject(this)">
+                                <i class="fas fa-heart"></i>
+                                <span>31</span>
+                            </div>
+                        </div>
+
+                        <p class="project-description">
+                            A comprehensive fitness tracking app with workout planning, progress monitoring, and
+                            nutrition logging. 
+                        </p>
+
+                        <div class="tech-tags">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">PWA</span>
+                            <span class="tech-tag">Chart.js</span>
+                            <span class="tech-tag">Responsive Design</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="#" class="project-link demo-btn">
+                                <i class="fas fa-external-link-alt"></i>
+                                Live Demo
+                            </a>
+                            <a href="#" class="project-link github-btn">
+                                <i class="fab fa-github"></i>
+                                GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+      
+
+
+ <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <h2 class="section-title">
+                Get In Touch
+               
+            </h2>
+            
+            <div class="contact-content">
+                <!-- Left Column - WhatsApp -->
+                <div class="contact-card whatsapp-card" id="whatsappCard">
+                    <h3 class="card-title">
+                        <i class="fab fa-whatsapp"></i>
+                        WhatsApp Contact
+                    </h3>
+                    
+                    <p class="card-description">
+                        <strong>Fastest way? 📱</strong> Message me directly on WhatsApp for quick responses and immediate assistance.
+                    </p>
+                    
+                    <a href="https://wa.me/1234567890" target="_blank" class="whatsapp-btn">
+                        <i class="fab fa-whatsapp"></i>
+                        Message on WhatsApp
+                    </a>
+                </div>
+                
+                <!-- Right Column - Email Form -->
+                <div class="contact-card email-card" id="emailCard">
+                    <h3 class="card-title">
+                        <i class="fas fa-envelope"></i>
+                        Email Contact Form
+                    </h3>
+                    
+                    <p class="card-description">
+                        <strong>Prefer Email? ✉️</strong> Enter your name and email below if you want me to contact you:
+                    </p>
+                    
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label class="form-label">Your Name</label>
+                            <input type="text" class="form-input" placeholder="Enter your name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Your Email</label>
+                            <input type="email" class="form-input" placeholder="Enter your email" required>
+                        </div>
+                        
+                        <button type="submit" class="send-btn">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                    
+                    <div class="success-message" id="successMessage">
+                        <i class="fas fa-check-circle"></i>
+                        Message sent successfully! I'll get back to you soon.
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Contact Icons Row -->
+            <div class="contact-icons">
+                <p class="icons-title">Or click the icon below to contact me directly:</p>
+                
+                <div class="icon-row" id="iconRow">
+                    <a href="mailto:hello@mahnoor.dev" class="icon-link" title="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://github.com/mahnoor-dev" target="_blank" class="icon-link" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/mahnoor-dev" target="_blank" class="icon-link" title="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://twitter.com/mahnoor_dev" target="_blank" class="icon-link" title="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Cursor Tracker -->
+            <div class="cursor-tracker" id="cursorTracker">
+                <div class="cursor-inner"></div>
+            </div>
+        </section>
+
+
+
+
+         <!-- Custom Cursor -->
+        <div class="cursor-tracker" id="cursorTracker">
+            <div class="cursor-inner"></div>
+        </div>
+
+<script src="script.js"></script>
+</body>
+</html>
